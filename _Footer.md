@@ -1,1 +1,0 @@
-![](http://cdn.trailsjs.io/art/backgrounds/trails-day.png)
