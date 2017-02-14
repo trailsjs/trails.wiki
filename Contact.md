@@ -1,1 +1,1 @@
-To contact the Trails.js team, email hello@trailsjs.io.
+To contact the Trails.js team, email **hello@trailsjs.io**.
